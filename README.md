@@ -47,7 +47,7 @@ EOF
 ### Option 2 — Build Native Rust Binary (~1.7–1.8 MB)
 
 ```bash
-git clone https://github.com/wrong-nebula/forma.git
+git clone https://github.com/Maathony/forma-rust-blender-.git
 cd forma
 cargo build --release
 ./target/release/forma eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'
